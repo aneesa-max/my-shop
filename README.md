@@ -129,7 +129,7 @@ Install Python on your computer and configure it with VS Code.
 ### Step 2: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/aneesa-max/my-shop.git
 ```
 
 ### Step 3: Open the Project Folder
